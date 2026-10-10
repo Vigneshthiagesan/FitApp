@@ -1,0 +1,6 @@
+{
+  "name": "ForgeMacro — AI Gym & Nutrition Tracker",
+  "description": "Mobile-first fitness tracking web app combining auto-rotating PPL workouts, Mifflin-St Jeor macro calculations, AI food photo vision recognition, and data-grounded coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
